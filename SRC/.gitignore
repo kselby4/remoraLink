@@ -1,0 +1,18 @@
+# Node dependencies (client + server)
+node_modules/
+
+# Build output (Vite, etc.)
+dist/
+build/
+*.log
+
+# Local env/config
+.env
+*.local
+
+# macOS junk
+.DS_Store
+
+# Editor/IDE settings
+.vscode/
+.idea/
